@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T01:48:57.846422Z",
+  "totalHotLeads": 1,
+  "totals": {
+    "hot": 0,
+    "contacted": 0,
+    "booked": 1
+  },
+  "stageBreakdown": [
+    {
+      "stage": "Descalificado",
+      "bucket": "booked",
+      "count": 1
+    }
+  ],
+  "leads": [
+    {
+      "name": "Maria Lozano Aceves",
+      "stage": "Descalificado",
+      "bucket": "booked",
+      "createdAt": "2026-11-28T21:25:15.241Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "mcamerina@att.net",
+      "phone": "+16504446002"
+    }
+  ]
+}
