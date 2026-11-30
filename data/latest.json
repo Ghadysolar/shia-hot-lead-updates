@@ -1,28 +1,51 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T01:48:57.846422Z",
-  "totalHotLeads": 1,
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T02:23:16.869744Z",
+  "totalHotLeads": 3,
   "totals": {
-    "hot": 0,
+    "hot": 1,
     "contacted": 0,
-    "booked": 1
+    "booked": 2
   },
   "stageBreakdown": [
     {
-      "stage": "Descalificado",
+      "stage": "Cita Agendada",
       "bucket": "booked",
+      "count": 2
+    },
+    {
+      "stage": "Hot Lead In",
+      "bucket": "hot",
       "count": 1
     }
   ],
   "leads": [
     {
-      "name": "Maria Lozano Aceves",
-      "stage": "Descalificado",
+      "name": "Erica Contreras",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-11-30T02:10:37.274Z",
+      "rep": "Tania Díaz",
+      "email": "ariasoxnard@aol.com",
+      "phone": "+18058327727"
+    },
+    {
+      "name": "Jose Perez",
+      "stage": "Cita Agendada",
       "bucket": "booked",
-      "createdAt": "2026-11-28T21:25:15.241Z",
-      "rep": "Itzel Gálvez Martínez",
-      "email": "mcamerina@att.net",
-      "phone": "+16504446002"
+      "createdAt": "2026-11-30T00:51:54.773Z",
+      "rep": "Esmeralda Ribon",
+      "email": "plupe4105@gmail.com",
+      "phone": "+18315358132"
+    },
+    {
+      "name": "Angelita Rubalcava",
+      "stage": "Cita Agendada",
+      "bucket": "booked",
+      "createdAt": "2026-11-29T21:01:22.408Z",
+      "rep": "Karina Vasquez",
+      "email": "mariarubalcava@gmail.com",
+      "phone": "+18052649636"
     }
   ]
 }
