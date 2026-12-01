@@ -1,51 +1,88 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T02:23:16.869744Z",
-  "totalHotLeads": 3,
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T09:41:21.157511Z",
+  "totalHotLeads": 6,
   "totals": {
-    "hot": 1,
-    "contacted": 0,
+    "hot": 2,
+    "contacted": 2,
     "booked": 2
   },
   "stageBreakdown": [
     {
-      "stage": "Cita Agendada",
-      "bucket": "booked",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
       "count": 2
     },
     {
-      "stage": "Hot Lead In",
-      "bucket": "hot",
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "count": 2
+    },
+    {
+      "stage": "Cita Agendada",
+      "bucket": "booked",
+      "count": 1
+    },
+    {
+      "stage": "Descalificado",
+      "bucket": "booked",
       "count": 1
     }
   ],
   "leads": [
     {
-      "name": "Erica Contreras",
+      "name": "Alvaro Baires Baires",
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "createdAt": "2026-11-30T02:10:37.274Z",
+      "createdAt": "2026-12-01T07:44:50.933Z",
+      "rep": "Estefania Colin",
+      "email": "bairesalvaro9@gmail.com",
+      "phone": "+12132647845"
+    },
+    {
+      "name": "Miguel Delgado",
+      "stage": "Cita Agendada",
+      "bucket": "booked",
+      "createdAt": "2026-12-01T03:24:04.493Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "migueldelgado510@gmail.com",
+      "phone": "+15105769074"
+    },
+    {
+      "name": "Jose Martinez",
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "createdAt": "2026-12-01T01:28:54.418Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "viridinaehijos@gmail.com",
+      "phone": "+18314062358"
+    },
+    {
+      "name": "Hugo Lopez",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-01T01:13:06.146Z",
       "rep": "Tania Díaz",
-      "email": "ariasoxnard@aol.com",
-      "phone": "+18058327727"
+      "email": "valdelopezmariona@gmail.com",
+      "phone": "+11661932336"
     },
     {
-      "name": "Jose Perez",
-      "stage": "Cita Agendada",
+      "name": "Trinidad Torres",
+      "stage": "Descalificado",
       "bucket": "booked",
-      "createdAt": "2026-11-30T00:51:54.773Z",
+      "createdAt": "2026-11-30T21:48:12.530Z",
+      "rep": "Daglys  Rugeles",
+      "email": "torres927@yahoo.com",
+      "phone": "+15623557733"
+    },
+    {
+      "name": "Jesus Nunez",
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "createdAt": "2026-11-30T21:20:48.487Z",
       "rep": "Esmeralda Ribon",
-      "email": "plupe4105@gmail.com",
-      "phone": "+18315358132"
-    },
-    {
-      "name": "Angelita Rubalcava",
-      "stage": "Cita Agendada",
-      "bucket": "booked",
-      "createdAt": "2026-11-29T21:01:22.408Z",
-      "rep": "Karina Vasquez",
-      "email": "mariarubalcava@gmail.com",
-      "phone": "+18052649636"
+      "email": "j.o.nunez618@gimail.com",
+      "phone": "+18058890098"
     }
   ]
 }
