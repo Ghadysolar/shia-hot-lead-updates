@@ -1,166 +1,120 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T16:32:38.380883Z",
-  "totalHotLeads": 13,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T20:50:07.872619Z",
+  "totalHotLeads": 9,
   "totals": {
-    "hot": 5,
-    "contacted": 4,
-    "booked": 4
+    "hot": 3,
+    "contacted": 3,
+    "booked": 3
   },
   "stageBreakdown": [
     {
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "count": 5
+      "count": 3
     },
     {
-      "stage": "Sin respuesta y contactado Karina",
-      "bucket": "contacted",
-      "count": 2
-    },
-    {
-      "stage": "Cita Agendada",
+      "stage": "Cerrado",
       "bucket": "booked",
       "count": 2
     },
     {
       "stage": "Sin Respuesta (Seguimiento)",
       "bucket": "contacted",
+      "count": 2
+    },
+    {
+      "stage": "DQ por credito",
+      "bucket": "booked",
       "count": 1
     },
     {
-      "stage": "Sin respuests y contactado Daglys",
+      "stage": "CALL LATER",
       "bucket": "contacted",
-      "count": 1
-    },
-    {
-      "stage": "Descalificado",
-      "bucket": "booked",
-      "count": 1
-    },
-    {
-      "stage": "No se presento y sentado Karina",
-      "bucket": "booked",
       "count": 1
     }
   ],
   "leads": [
     {
-      "name": "Blanca Ortiz",
-      "stage": "Sin respuesta y contactado Karina",
-      "bucket": "contacted",
-      "createdAt": "2026-12-02T15:14:56.908Z",
-      "rep": "Karina Vasquez",
-      "email": "b1alcala1@hotmail.com",
-      "phone": "+18055093219"
-    },
-    {
-      "name": "Gloria Santos",
+      "name": "Noe Lopez",
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "createdAt": "2026-12-02T15:12:36.856Z",
+      "createdAt": "2026-12-03T19:27:02.114Z",
       "rep": "Estefania Colin",
-      "email": "placidiaisaguirre@yahoo.com",
-      "phone": "+17472293950"
+      "email": "lnoe0327@gmail.com",
+      "phone": "+16195863191"
     },
     {
-      "name": "Edly Cuevas",
+      "name": "Victoria Rodriguez",
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "createdAt": "2026-12-02T14:43:57.579Z",
+      "createdAt": "2026-12-03T11:52:46.994Z",
       "rep": "Itzel Gálvez Martínez",
-      "email": "tatiana.c7011@gmail.com",
-      "phone": "+18183719180"
+      "email": "victoriaperezrodriguez70@gmail.com",
+      "phone": "+13234060925"
     },
     {
-      "name": "Nicandro Arellano",
+      "name": "Maria Diaz",
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "createdAt": "2026-12-02T14:11:52.452Z",
+      "createdAt": "2026-12-03T04:45:48.569Z",
       "rep": "Tania Díaz",
-      "email": "nicandroarellano951@gmail.com",
-      "phone": "+19517567003"
+      "email": "marylu3873@aol.com",
+      "phone": "+17602380069"
     },
     {
-      "name": "Alberto Mendoza",
-      "stage": "Cita Agendada",
+      "name": "Maria Carmona",
+      "stage": "Cerrado",
       "bucket": "booked",
-      "createdAt": "2026-12-02T13:42:16.430Z",
+      "createdAt": "2026-12-03T03:44:11.809Z",
       "rep": "Daglys  Rugeles",
-      "email": "alberto6593@att.net",
-      "phone": "+12094895595"
+      "email": "carmen92181@hotmail.com",
+      "phone": "+16267594420"
     },
     {
-      "name": "Consuelo Ramírez",
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "createdAt": "2026-12-02T09:23:44.291Z",
-      "rep": "Esmeralda Ribon",
-      "email": "consueloramirez29@yahoo.com",
-      "phone": "+15102247006"
-    },
-    {
-      "name": "Connie Ardila",
-      "stage": "Sin respuesta y contactado Karina",
-      "bucket": "contacted",
-      "createdAt": "2026-12-02T05:40:37.914Z",
-      "rep": "Karina Vasquez",
-      "email": "maconar05@yahoo.com",
-      "phone": "+17146065084"
-    },
-    {
-      "name": "Ghean Maksimow",
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "createdAt": "2026-12-02T04:55:20.477Z",
-      "rep": "Estefania Colin",
-      "email": "ghean@bowgenie.com",
-      "phone": "+16198881936"
-    },
-    {
-      "name": "Martha Garcia",
+      "name": "I santos Valdés",
       "stage": "Sin Respuesta (Seguimiento)",
       "bucket": "contacted",
-      "createdAt": "2026-12-02T01:33:28.313Z",
-      "rep": "Itzel Gálvez Martínez",
-      "email": "mgarcis080459@gmail.com",
-      "phone": "+19092299282"
-    },
-    {
-      "name": "Juan Sanchez",
-      "stage": "Cita Agendada",
-      "bucket": "booked",
-      "createdAt": "2026-12-02T01:20:48.859Z",
-      "rep": "Tania Díaz",
-      "email": "juans8420@yahoo.com",
-      "phone": "+18058786665"
-    },
-    {
-      "name": "Hector Casanova",
-      "stage": "Sin respuests y contactado Daglys",
-      "bucket": "contacted",
-      "createdAt": "2026-12-02T00:57:38.478Z",
-      "rep": "Daglys  Rugeles",
-      "email": "hector@casanovafishtacos.com",
-      "phone": "+16198228310"
-    },
-    {
-      "name": "Miguel Farias Farias",
-      "stage": "Descalificado",
-      "bucket": "booked",
-      "createdAt": "2026-12-02T00:29:49.965Z",
+      "createdAt": "2026-12-03T03:09:44.907Z",
       "rep": "Esmeralda Ribon",
-      "email": "miguelfarias999@icloud.com",
-      "phone": "+16265396814"
+      "email": "santos772@yahoo.com",
+      "phone": "+16507395255"
     },
     {
-      "name": "Miriam Perkins",
-      "stage": "No se presento y sentado Karina",
+      "name": "Pamela Chapeton",
+      "stage": "Cerrado",
       "bucket": "booked",
-      "createdAt": "2026-12-02T00:07:37.572Z",
+      "createdAt": "2026-12-03T00:34:55.209Z",
       "rep": "Karina Vasquez",
-      "email": "miriamperkins@att.net",
-      "phone": "+16197377599"
+      "email": "pamelachapeton14@gmail.com",
+      "phone": "+13239998845"
+    },
+    {
+      "name": "Eva Villagomez Villagomez",
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "createdAt": "2026-12-02T23:31:20.802Z",
+      "rep": "Estefania Colin",
+      "email": "evavillagomez75@icloud.com",
+      "phone": "+15419366007"
+    },
+    {
+      "name": "Martin Hernandez",
+      "stage": "DQ por credito",
+      "bucket": "booked",
+      "createdAt": "2026-12-02T21:20:36.162Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "martinnalvarezz91@gmail.com",
+      "phone": "+15594747421"
+    },
+    {
+      "name": "Luis Macias",
+      "stage": "CALL LATER",
+      "bucket": "contacted",
+      "createdAt": "2026-12-02T21:06:31.025Z",
+      "rep": "Tania Díaz",
+      "email": "lhmm7080@yahoo.com",
+      "phone": "+14084574005"
     }
   ]
 }
