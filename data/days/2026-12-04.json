@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T10:29:38.297310Z",
+  "totalHotLeads": 5,
+  "totals": {
+    "hot": 2,
+    "contacted": 3,
+    "booked": 0
+  },
+  "stageBreakdown": [
+    {
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "count": 2
+    },
+    {
+      "stage": "Sin respuests y contactado Daglys",
+      "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "Sin respuesta y contactado Karina",
+      "bucket": "contacted",
+      "count": 1
+    }
+  ],
+  "leads": [
+    {
+      "name": "Bernardina Alvarez",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-04T03:57:58.532Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "bernardina5831@hotmail.com",
+      "phone": "+19512351862"
+    },
+    {
+      "name": "Francisco Mora",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-04T00:20:43.135Z",
+      "rep": "Tania Díaz",
+      "email": "franciscom778@aol.com",
+      "phone": "+17073348572"
+    },
+    {
+      "name": "Luis Bodington",
+      "stage": "Sin respuests y contactado Daglys",
+      "bucket": "contacted",
+      "createdAt": "2026-12-04T00:14:47.745Z",
+      "rep": "Daglys  Rugeles",
+      "email": "lebodington@gmail.com",
+      "phone": "+12148932113"
+    },
+    {
+      "name": "Alejandro Uroza",
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "createdAt": "2026-12-03T22:22:30.249Z",
+      "rep": "Esmeralda Ribon",
+      "email": "urozaalejandro61@gmail.com",
+      "phone": "+13236337085"
+    },
+    {
+      "name": "Magdalena Avendano",
+      "stage": "Sin respuesta y contactado Karina",
+      "bucket": "contacted",
+      "createdAt": "2026-12-03T22:12:32.113Z",
+      "rep": "Karina Vasquez",
+      "email": "magaven56@yahoo.com",
+      "phone": "+17607688495"
+    }
+  ]
+}

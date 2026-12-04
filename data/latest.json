@@ -1,120 +1,79 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T20:50:07.872619Z",
-  "totalHotLeads": 9,
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T10:29:38.297310Z",
+  "totalHotLeads": 5,
   "totals": {
-    "hot": 3,
+    "hot": 2,
     "contacted": 3,
-    "booked": 3
+    "booked": 0
   },
   "stageBreakdown": [
     {
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "count": 3
+      "count": 2
     },
     {
-      "stage": "Cerrado",
-      "bucket": "booked",
-      "count": 2
+      "stage": "Sin respuests y contactado Daglys",
+      "bucket": "contacted",
+      "count": 1
     },
     {
       "stage": "Sin Respuesta (Seguimiento)",
       "bucket": "contacted",
-      "count": 2
-    },
-    {
-      "stage": "DQ por credito",
-      "bucket": "booked",
       "count": 1
     },
     {
-      "stage": "CALL LATER",
+      "stage": "Sin respuesta y contactado Karina",
       "bucket": "contacted",
       "count": 1
     }
   ],
   "leads": [
     {
-      "name": "Noe Lopez",
+      "name": "Bernardina Alvarez",
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "createdAt": "2026-12-03T19:27:02.114Z",
-      "rep": "Estefania Colin",
-      "email": "lnoe0327@gmail.com",
-      "phone": "+16195863191"
-    },
-    {
-      "name": "Victoria Rodriguez",
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "createdAt": "2026-12-03T11:52:46.994Z",
+      "createdAt": "2026-12-04T03:57:58.532Z",
       "rep": "Itzel Gálvez Martínez",
-      "email": "victoriaperezrodriguez70@gmail.com",
-      "phone": "+13234060925"
+      "email": "bernardina5831@hotmail.com",
+      "phone": "+19512351862"
     },
     {
-      "name": "Maria Diaz",
+      "name": "Francisco Mora",
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "createdAt": "2026-12-03T04:45:48.569Z",
+      "createdAt": "2026-12-04T00:20:43.135Z",
       "rep": "Tania Díaz",
-      "email": "marylu3873@aol.com",
-      "phone": "+17602380069"
+      "email": "franciscom778@aol.com",
+      "phone": "+17073348572"
     },
     {
-      "name": "Maria Carmona",
-      "stage": "Cerrado",
-      "bucket": "booked",
-      "createdAt": "2026-12-03T03:44:11.809Z",
+      "name": "Luis Bodington",
+      "stage": "Sin respuests y contactado Daglys",
+      "bucket": "contacted",
+      "createdAt": "2026-12-04T00:14:47.745Z",
       "rep": "Daglys  Rugeles",
-      "email": "carmen92181@hotmail.com",
-      "phone": "+16267594420"
+      "email": "lebodington@gmail.com",
+      "phone": "+12148932113"
     },
     {
-      "name": "I santos Valdés",
+      "name": "Alejandro Uroza",
       "stage": "Sin Respuesta (Seguimiento)",
       "bucket": "contacted",
-      "createdAt": "2026-12-03T03:09:44.907Z",
+      "createdAt": "2026-12-03T22:22:30.249Z",
       "rep": "Esmeralda Ribon",
-      "email": "santos772@yahoo.com",
-      "phone": "+16507395255"
+      "email": "urozaalejandro61@gmail.com",
+      "phone": "+13236337085"
     },
     {
-      "name": "Pamela Chapeton",
-      "stage": "Cerrado",
-      "bucket": "booked",
-      "createdAt": "2026-12-03T00:34:55.209Z",
+      "name": "Magdalena Avendano",
+      "stage": "Sin respuesta y contactado Karina",
+      "bucket": "contacted",
+      "createdAt": "2026-12-03T22:12:32.113Z",
       "rep": "Karina Vasquez",
-      "email": "pamelachapeton14@gmail.com",
-      "phone": "+13239998845"
-    },
-    {
-      "name": "Eva Villagomez Villagomez",
-      "stage": "Sin Respuesta (Seguimiento)",
-      "bucket": "contacted",
-      "createdAt": "2026-12-02T23:31:20.802Z",
-      "rep": "Estefania Colin",
-      "email": "evavillagomez75@icloud.com",
-      "phone": "+15419366007"
-    },
-    {
-      "name": "Martin Hernandez",
-      "stage": "DQ por credito",
-      "bucket": "booked",
-      "createdAt": "2026-12-02T21:20:36.162Z",
-      "rep": "Itzel Gálvez Martínez",
-      "email": "martinnalvarezz91@gmail.com",
-      "phone": "+15594747421"
-    },
-    {
-      "name": "Luis Macias",
-      "stage": "CALL LATER",
-      "bucket": "contacted",
-      "createdAt": "2026-12-02T21:06:31.025Z",
-      "rep": "Tania Díaz",
-      "email": "lhmm7080@yahoo.com",
-      "phone": "+14084574005"
+      "email": "magaven56@yahoo.com",
+      "phone": "+17607688495"
     }
   ]
 }
