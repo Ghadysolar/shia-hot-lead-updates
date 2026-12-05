@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T02:44:40.576753Z",
+  "totalHotLeads": 2,
+  "totals": {
+    "hot": 0,
+    "contacted": 2,
+    "booked": 0
+  },
+  "stageBreakdown": [
+    {
+      "stage": "Sin respuests y contactado Daglys",
+      "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "count": 1
+    }
+  ],
+  "leads": [
+    {
+      "name": "Maria agnes Dade",
+      "stage": "Sin respuests y contactado Daglys",
+      "bucket": "contacted",
+      "createdAt": "2026-12-04T23:10:54.915Z",
+      "rep": "Daglys  Rugeles",
+      "email": "madade622@gmail.com",
+      "phone": "+17073424512"
+    },
+    {
+      "name": "Araceli Rocha",
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "createdAt": "2026-12-04T21:15:47.694Z",
+      "rep": "Esmeralda Ribon",
+      "email": "lizardejose8@gmail.com",
+      "phone": "+18317407976"
+    }
+  ]
+}

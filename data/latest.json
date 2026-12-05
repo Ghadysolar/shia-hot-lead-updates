@@ -1,18 +1,13 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T10:29:38.297310Z",
-  "totalHotLeads": 5,
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T02:44:40.576753Z",
+  "totalHotLeads": 2,
   "totals": {
-    "hot": 2,
-    "contacted": 3,
+    "hot": 0,
+    "contacted": 2,
     "booked": 0
   },
   "stageBreakdown": [
-    {
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "count": 2
-    },
     {
       "stage": "Sin respuests y contactado Daglys",
       "bucket": "contacted",
@@ -20,60 +15,28 @@
     },
     {
       "stage": "Sin Respuesta (Seguimiento)",
-      "bucket": "contacted",
-      "count": 1
-    },
-    {
-      "stage": "Sin respuesta y contactado Karina",
       "bucket": "contacted",
       "count": 1
     }
   ],
   "leads": [
     {
-      "name": "Bernardina Alvarez",
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "createdAt": "2026-12-04T03:57:58.532Z",
-      "rep": "Itzel Gálvez Martínez",
-      "email": "bernardina5831@hotmail.com",
-      "phone": "+19512351862"
-    },
-    {
-      "name": "Francisco Mora",
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "createdAt": "2026-12-04T00:20:43.135Z",
-      "rep": "Tania Díaz",
-      "email": "franciscom778@aol.com",
-      "phone": "+17073348572"
-    },
-    {
-      "name": "Luis Bodington",
+      "name": "Maria agnes Dade",
       "stage": "Sin respuests y contactado Daglys",
       "bucket": "contacted",
-      "createdAt": "2026-12-04T00:14:47.745Z",
+      "createdAt": "2026-12-04T23:10:54.915Z",
       "rep": "Daglys  Rugeles",
-      "email": "lebodington@gmail.com",
-      "phone": "+12148932113"
+      "email": "madade622@gmail.com",
+      "phone": "+17073424512"
     },
     {
-      "name": "Alejandro Uroza",
+      "name": "Araceli Rocha",
       "stage": "Sin Respuesta (Seguimiento)",
       "bucket": "contacted",
-      "createdAt": "2026-12-03T22:22:30.249Z",
+      "createdAt": "2026-12-04T21:15:47.694Z",
       "rep": "Esmeralda Ribon",
-      "email": "urozaalejandro61@gmail.com",
-      "phone": "+13236337085"
-    },
-    {
-      "name": "Magdalena Avendano",
-      "stage": "Sin respuesta y contactado Karina",
-      "bucket": "contacted",
-      "createdAt": "2026-12-03T22:12:32.113Z",
-      "rep": "Karina Vasquez",
-      "email": "magaven56@yahoo.com",
-      "phone": "+17607688495"
+      "email": "lizardejose8@gmail.com",
+      "phone": "+18317407976"
     }
   ]
 }
