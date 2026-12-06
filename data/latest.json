@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T02:44:40.576753Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T02:00:13.364813Z",
   "totalHotLeads": 2,
   "totals": {
-    "hot": 0,
-    "contacted": 2,
-    "booked": 0
+    "hot": 1,
+    "contacted": 0,
+    "booked": 1
   },
   "stageBreakdown": [
     {
-      "stage": "Sin respuests y contactado Daglys",
-      "bucket": "contacted",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
       "count": 1
     },
     {
-      "stage": "Sin Respuesta (Seguimiento)",
-      "bucket": "contacted",
+      "stage": "Descalificado",
+      "bucket": "booked",
       "count": 1
     }
   ],
   "leads": [
     {
-      "name": "Maria agnes Dade",
-      "stage": "Sin respuests y contactado Daglys",
-      "bucket": "contacted",
-      "createdAt": "2026-12-04T23:10:54.915Z",
-      "rep": "Daglys  Rugeles",
-      "email": "madade622@gmail.com",
-      "phone": "+17073424512"
+      "name": "Luz Ayala",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-06T00:40:15.013Z",
+      "rep": "Tania Díaz",
+      "email": "luzm.ayala58@yahoo.com",
+      "phone": "+19162369706"
     },
     {
-      "name": "Araceli Rocha",
-      "stage": "Sin Respuesta (Seguimiento)",
-      "bucket": "contacted",
-      "createdAt": "2026-12-04T21:15:47.694Z",
-      "rep": "Esmeralda Ribon",
-      "email": "lizardejose8@gmail.com",
-      "phone": "+18317407976"
+      "name": "Eugenio Reyes",
+      "stage": "Descalificado",
+      "bucket": "booked",
+      "createdAt": "2026-12-05T22:19:30.629Z",
+      "rep": "Daglys  Rugeles",
+      "email": "reyeseugenio688@gmail.com",
+      "phone": "+16614121012"
     }
   ]
 }
