@@ -1,42 +1,12 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T02:00:13.364813Z",
-  "totalHotLeads": 2,
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T02:12:57.228724Z",
+  "totalHotLeads": 0,
   "totals": {
-    "hot": 1,
+    "hot": 0,
     "contacted": 0,
-    "booked": 1
+    "booked": 0
   },
-  "stageBreakdown": [
-    {
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "count": 1
-    },
-    {
-      "stage": "Descalificado",
-      "bucket": "booked",
-      "count": 1
-    }
-  ],
-  "leads": [
-    {
-      "name": "Luz Ayala",
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "createdAt": "2026-12-06T00:40:15.013Z",
-      "rep": "Tania Díaz",
-      "email": "luzm.ayala58@yahoo.com",
-      "phone": "+19162369706"
-    },
-    {
-      "name": "Eugenio Reyes",
-      "stage": "Descalificado",
-      "bucket": "booked",
-      "createdAt": "2026-12-05T22:19:30.629Z",
-      "rep": "Daglys  Rugeles",
-      "email": "reyeseugenio688@gmail.com",
-      "phone": "+16614121012"
-    }
-  ]
+  "stageBreakdown": [],
+  "leads": []
 }
