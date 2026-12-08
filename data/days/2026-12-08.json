@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T06:57:41.655992Z",
+  "totalHotLeads": 9,
+  "totals": {
+    "hot": 5,
+    "contacted": 3,
+    "booked": 1
+  },
+  "stageBreakdown": [
+    {
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "count": 5
+    },
+    {
+      "stage": "Sin respuests y contactado Daglys",
+      "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "Sin respuesta y contactado Karina",
+      "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "Cita Agendada",
+      "bucket": "booked",
+      "count": 1
+    }
+  ],
+  "leads": [
+    {
+      "name": "Pedro rosales Torres",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-08T05:58:08.227Z",
+      "rep": "Esmeralda Ribon",
+      "email": "pedrotorres532@icloud.com",
+      "phone": "+15597187692"
+    },
+    {
+      "name": "Isabel Apodaca",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-08T05:24:52.052Z",
+      "rep": "Karina Vasquez",
+      "email": "plazolascleaning@gmail.com",
+      "phone": "+17609140196"
+    },
+    {
+      "name": "Luis Reyes",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-08T04:51:30.984Z",
+      "rep": "Estefania Colin",
+      "email": "monyreyes70@gmail.com",
+      "phone": "+17609203577"
+    },
+    {
+      "name": "Jose trejos Trejos",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-08T03:35:33.081Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "nicatrejosdejesus@gmail.com",
+      "phone": "+13235364901"
+    },
+    {
+      "name": "Jose Perez",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-08T03:14:20.901Z",
+      "rep": "Tania Díaz",
+      "email": "jesseboy75@yahoo.com",
+      "phone": "+17605800312"
+    },
+    {
+      "name": "Jose Zepeda",
+      "stage": "Sin respuests y contactado Daglys",
+      "bucket": "contacted",
+      "createdAt": "2026-12-08T02:14:20.034Z",
+      "rep": "Daglys  Rugeles",
+      "email": "zeppijoe2@gmail.com",
+      "phone": "+16194518140"
+    },
+    {
+      "name": "VICTOR ALVAREZ",
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "createdAt": "2026-12-08T00:21:50.216Z",
+      "rep": "Esmeralda Ribon",
+      "email": "vic19560@yahoo.com",
+      "phone": "+12097650814"
+    },
+    {
+      "name": "Nelson Castrillo",
+      "stage": "Sin respuesta y contactado Karina",
+      "bucket": "contacted",
+      "createdAt": "2026-12-07T22:55:16.627Z",
+      "rep": "Karina Vasquez",
+      "email": "castrilloheating@gmail.com",
+      "phone": "+14084225820"
+    },
+    {
+      "name": "Willians Moreno",
+      "stage": "Cita Agendada",
+      "bucket": "booked",
+      "createdAt": "2026-12-07T21:32:08.825Z",
+      "rep": "Estefania Colin",
+      "email": "moreno.willians@yahoo.com",
+      "phone": "+13232705465"
+    }
+  ]
+}
