@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T05:16:52.698281Z",
+  "totalHotLeads": 4,
+  "totals": {
+    "hot": 1,
+    "contacted": 2,
+    "booked": 1
+  },
+  "stageBreakdown": [
+    {
+      "stage": "CALL LATER",
+      "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "Cerrado",
+      "bucket": "booked",
+      "count": 1
+    },
+    {
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "count": 1
+    }
+  ],
+  "leads": [
+    {
+      "name": "Noemi vallin Vallin",
+      "stage": "CALL LATER",
+      "bucket": "contacted",
+      "createdAt": "2026-12-09T01:50:05.339Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "noemivallin@yahoo.com",
+      "phone": "+13103653828"
+    },
+    {
+      "name": "Jesus Barboza",
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "createdAt": "2026-12-09T01:31:49.910Z",
+      "rep": "Esmeralda Ribon",
+      "email": "jayonayonayon@gmail.com",
+      "phone": "+15594004616"
+    },
+    {
+      "name": "Mayra Almodovar",
+      "stage": "Cerrado",
+      "bucket": "booked",
+      "createdAt": "2026-12-08T22:37:17.222Z",
+      "rep": "Karina Vasquez",
+      "email": "mayraalmodovar935@gmail.com",
+      "phone": "+13232833440"
+    },
+    {
+      "name": "Luis Hurtado",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-08T21:06:35.151Z",
+      "rep": "Estefania Colin",
+      "email": "luisalbertohch@gmail.com",
+      "phone": "+17605836950"
+    }
+  ]
+}
