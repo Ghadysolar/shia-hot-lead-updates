@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T05:16:52.698281Z",
-  "totalHotLeads": 4,
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T09:10:25.420169Z",
+  "totalHotLeads": 5,
   "totals": {
-    "hot": 1,
+    "hot": 2,
     "contacted": 2,
     "booked": 1
   },
   "stageBreakdown": [
     {
-      "stage": "CALL LATER",
-      "bucket": "contacted",
-      "count": 1
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "count": 2
     },
     {
-      "stage": "Sin Respuesta (Seguimiento)",
+      "stage": "Contactado",
       "bucket": "contacted",
       "count": 1
     },
@@ -24,47 +24,56 @@
       "count": 1
     },
     {
-      "stage": "Hot Lead In",
-      "bucket": "hot",
+      "stage": "Sin respuests y contactado Daglys",
+      "bucket": "contacted",
       "count": 1
     }
   ],
   "leads": [
     {
-      "name": "Noemi vallin Vallin",
-      "stage": "CALL LATER",
-      "bucket": "contacted",
-      "createdAt": "2026-12-09T01:50:05.339Z",
-      "rep": "Itzel Gálvez Martínez",
-      "email": "noemivallin@yahoo.com",
-      "phone": "+13103653828"
-    },
-    {
-      "name": "Jesus Barboza",
-      "stage": "Sin Respuesta (Seguimiento)",
-      "bucket": "contacted",
-      "createdAt": "2026-12-09T01:31:49.910Z",
-      "rep": "Esmeralda Ribon",
-      "email": "jayonayonayon@gmail.com",
-      "phone": "+15594004616"
-    },
-    {
-      "name": "Mayra Almodovar",
-      "stage": "Cerrado",
-      "bucket": "booked",
-      "createdAt": "2026-12-08T22:37:17.222Z",
-      "rep": "Karina Vasquez",
-      "email": "mayraalmodovar935@gmail.com",
-      "phone": "+13232833440"
-    },
-    {
-      "name": "Luis Hurtado",
+      "name": "Fernando Camarillo",
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "createdAt": "2026-12-08T21:06:35.151Z",
+      "createdAt": "2026-12-10T09:06:25.511Z",
+      "rep": "Karina Vasquez",
+      "email": "fcamarillo03@gmail.com",
+      "phone": "+15593953739"
+    },
+    {
+      "name": "Nora Diaz Diaz",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-10T01:35:32.279Z",
       "rep": "Estefania Colin",
-      "email": "luisalbertohch@gmail.com",
-      "phone": "+17605836950"
+      "email": "norita02@msn.com",
+      "phone": "+16192886947"
+    },
+    {
+      "name": "Jose Martinez",
+      "stage": "Contactado",
+      "bucket": "contacted",
+      "createdAt": "2026-12-10T01:05:03.066Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "jose.ivanmtz2014@gmail.com",
+      "phone": "+12096750643"
+    },
+    {
+      "name": "Jose Nuno",
+      "stage": "Cerrado",
+      "bucket": "booked",
+      "createdAt": "2026-12-09T21:56:46.360Z",
+      "rep": "Tania Díaz",
+      "email": "josenuno1935@gmail.com",
+      "phone": "+16616587936"
+    },
+    {
+      "name": "Carlos Lopez",
+      "stage": "Sin respuests y contactado Daglys",
+      "bucket": "contacted",
+      "createdAt": "2026-12-09T21:21:29.776Z",
+      "rep": "Daglys  Rugeles",
+      "email": "mamucha7010@gmail.com",
+      "phone": "+15624171611"
     }
   ]
 }
