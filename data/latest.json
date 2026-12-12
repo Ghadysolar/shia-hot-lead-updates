@@ -1,92 +1,70 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T10:45:22.086464Z",
-  "totalHotLeads": 7,
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T10:52:02.557300Z",
+  "totalHotLeads": 4,
   "totals": {
-    "hot": 5,
+    "hot": 1,
     "contacted": 2,
-    "booked": 0
+    "booked": 1
   },
   "stageBreakdown": [
     {
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "count": 5
+      "count": 1
     },
     {
-      "stage": "CALL LATER",
-      "bucket": "contacted",
+      "stage": "Leads extranos y Fuera de zona",
+      "bucket": "booked",
       "count": 1
     },
     {
       "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "Sin respuesta y contactado Karina",
       "bucket": "contacted",
       "count": 1
     }
   ],
   "leads": [
     {
-      "name": "luna Isabel Mebarak",
+      "name": "Irma C Castillo",
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "createdAt": "2026-12-11T06:46:16.517Z",
-      "rep": "Tania Díaz",
-      "email": "smoon0223@gmail.com",
-      "phone": "+18312304578"
-    },
-    {
-      "name": "Genoveva Fernandez",
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "createdAt": "2026-12-11T05:56:22.607Z",
+      "createdAt": "2026-12-12T08:25:04.138Z",
       "rep": "Daglys  Rugeles",
-      "email": "veva333@hotmail.com",
-      "phone": "+13108470364"
+      "email": "irmanova1939@g.mail.com",
+      "phone": "+14243684045"
     },
     {
-      "name": "Cleide Pereira Borras",
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "createdAt": "2026-12-11T04:39:55.380Z",
+      "name": "Cesar De Saracho",
+      "stage": "Leads extranos y Fuera de zona",
+      "bucket": "booked",
+      "createdAt": "2026-12-12T03:25:01.212Z",
       "rep": "Esmeralda Ribon",
-      "email": "cpborras@hotmail.com",
-      "phone": "+18183839026"
+      "email": "desarachocesar@gmail.com",
+      "phone": "+15209903697"
     },
     {
-      "name": "Ernesto Solis",
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "createdAt": "2026-12-11T04:23:00.709Z",
-      "rep": "Karina Vasquez",
-      "email": "escalnet@gmail.com",
-      "phone": "+19162138060"
-    },
-    {
-      "name": "Barbarita Franco",
-      "stage": "CALL LATER",
-      "bucket": "contacted",
-      "createdAt": "2026-12-11T01:24:02.578Z",
-      "rep": "Estefania Colin",
-      "email": "barbarafrancoponce@gmail.com",
-      "phone": "+15106008566"
-    },
-    {
-      "name": "Francisco Rebollar",
+      "name": "Rene Martinez",
       "stage": "Sin Respuesta (Seguimiento)",
       "bucket": "contacted",
-      "createdAt": "2026-12-10T22:56:53.490Z",
+      "createdAt": "2026-12-12T00:17:59.657Z",
       "rep": "Itzel Gálvez Martínez",
-      "email": "jnjaduconstruction@gmail.com",
-      "phone": "+16262338892"
+      "email": "reneorlandomartinez@yahoo.com",
+      "phone": "+13234484862"
     },
     {
-      "name": "Ramiro Serrano",
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "createdAt": "2026-12-10T22:01:21.431Z",
-      "rep": "Tania Díaz",
-      "email": "serado197@gmail.com",
-      "phone": "+19517256088"
+      "name": "Zele De la cruz",
+      "stage": "Sin respuesta y contactado Karina",
+      "bucket": "contacted",
+      "createdAt": "2026-12-11T23:44:50.240Z",
+      "rep": "Karina Vasquez",
+      "email": "zelerinadelacruzherrera@gmail.com",
+      "phone": "+18052682177"
     }
   ]
 }

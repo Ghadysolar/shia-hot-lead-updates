@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T10:52:02.557300Z",
+  "totalHotLeads": 4,
+  "totals": {
+    "hot": 1,
+    "contacted": 2,
+    "booked": 1
+  },
+  "stageBreakdown": [
+    {
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "count": 1
+    },
+    {
+      "stage": "Leads extranos y Fuera de zona",
+      "bucket": "booked",
+      "count": 1
+    },
+    {
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "Sin respuesta y contactado Karina",
+      "bucket": "contacted",
+      "count": 1
+    }
+  ],
+  "leads": [
+    {
+      "name": "Irma C Castillo",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-12T08:25:04.138Z",
+      "rep": "Daglys  Rugeles",
+      "email": "irmanova1939@g.mail.com",
+      "phone": "+14243684045"
+    },
+    {
+      "name": "Cesar De Saracho",
+      "stage": "Leads extranos y Fuera de zona",
+      "bucket": "booked",
+      "createdAt": "2026-12-12T03:25:01.212Z",
+      "rep": "Esmeralda Ribon",
+      "email": "desarachocesar@gmail.com",
+      "phone": "+15209903697"
+    },
+    {
+      "name": "Rene Martinez",
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "createdAt": "2026-12-12T00:17:59.657Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "reneorlandomartinez@yahoo.com",
+      "phone": "+13234484862"
+    },
+    {
+      "name": "Zele De la cruz",
+      "stage": "Sin respuesta y contactado Karina",
+      "bucket": "contacted",
+      "createdAt": "2026-12-11T23:44:50.240Z",
+      "rep": "Karina Vasquez",
+      "email": "zelerinadelacruzherrera@gmail.com",
+      "phone": "+18052682177"
+    }
+  ]
+}
