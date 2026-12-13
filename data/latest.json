@@ -1,70 +1,129 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T10:52:02.557300Z",
-  "totalHotLeads": 4,
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T08:58:20.250431Z",
+  "totalHotLeads": 10,
   "totals": {
-    "hot": 1,
-    "contacted": 2,
+    "hot": 4,
+    "contacted": 5,
     "booked": 1
   },
   "stageBreakdown": [
     {
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "count": 1
+      "count": 4
     },
     {
-      "stage": "Leads extranos y Fuera de zona",
-      "bucket": "booked",
-      "count": 1
-    },
-    {
-      "stage": "Sin Respuesta (Seguimiento)",
+      "stage": "Contactado",
       "bucket": "contacted",
-      "count": 1
+      "count": 3
     },
     {
       "stage": "Sin respuesta y contactado Karina",
       "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "Sin respuests y contactado Daglys",
+      "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "Cita Agendada",
+      "bucket": "booked",
       "count": 1
     }
   ],
   "leads": [
     {
-      "name": "Irma C Castillo",
+      "name": "Leones meĺchor Melchor",
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "createdAt": "2026-12-12T08:25:04.138Z",
+      "createdAt": "2026-12-13T07:26:12.792Z",
       "rep": "Daglys  Rugeles",
-      "email": "irmanova1939@g.mail.com",
-      "phone": "+14243684045"
+      "email": "leonelmelchor258@gmail.com",
+      "phone": "+18184556359"
     },
     {
-      "name": "Cesar De Saracho",
-      "stage": "Leads extranos y Fuera de zona",
-      "bucket": "booked",
-      "createdAt": "2026-12-12T03:25:01.212Z",
+      "name": "Angela Soto",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-13T06:33:58.301Z",
       "rep": "Esmeralda Ribon",
-      "email": "desarachocesar@gmail.com",
-      "phone": "+15209903697"
+      "email": "angelasoto57@gmail.com",
+      "phone": "+14242100492"
     },
     {
-      "name": "Rene Martinez",
-      "stage": "Sin Respuesta (Seguimiento)",
-      "bucket": "contacted",
-      "createdAt": "2026-12-12T00:17:59.657Z",
-      "rep": "Itzel Gálvez Martínez",
-      "email": "reneorlandomartinez@yahoo.com",
-      "phone": "+13234484862"
-    },
-    {
-      "name": "Zele De la cruz",
+      "name": "Jose Lopez",
       "stage": "Sin respuesta y contactado Karina",
       "bucket": "contacted",
-      "createdAt": "2026-12-11T23:44:50.240Z",
+      "createdAt": "2026-12-13T03:55:29.961Z",
       "rep": "Karina Vasquez",
-      "email": "zelerinadelacruzherrera@gmail.com",
-      "phone": "+18052682177"
+      "email": "jesusgastelum74@gmail.com",
+      "phone": "+17606092860"
+    },
+    {
+      "name": "Mary Irma Duran Duran",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-13T03:40:39.470Z",
+      "rep": "Estefania Colin",
+      "email": "maryiduran77@gmail.com",
+      "phone": "+16192478481"
+    },
+    {
+      "name": "Carlos Lopez",
+      "stage": "Contactado",
+      "bucket": "contacted",
+      "createdAt": "2026-12-13T03:31:32.070Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "carelo.cl@gmail.com",
+      "phone": "+13104624968"
+    },
+    {
+      "name": "Omar Oregel",
+      "stage": "Contactado",
+      "bucket": "contacted",
+      "createdAt": "2026-12-13T02:14:46.266Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "oregel7@yahoo.com",
+      "phone": "+17148052956"
+    },
+    {
+      "name": "AARON Rohde",
+      "stage": "Sin respuests y contactado Daglys",
+      "bucket": "contacted",
+      "createdAt": "2026-12-13T00:51:15.463Z",
+      "rep": "Daglys  Rugeles",
+      "email": "arohde03@gmail.com",
+      "phone": "+18188137042"
+    },
+    {
+      "name": "Manuel Lorenzo",
+      "stage": "Contactado",
+      "bucket": "contacted",
+      "createdAt": "2026-12-12T23:31:39.155Z",
+      "rep": "Esmeralda Ribon",
+      "email": "manuellor@26gmail.com",
+      "phone": "+15593526098"
+    },
+    {
+      "name": "Victor Cohen",
+      "stage": "Cita Agendada",
+      "bucket": "booked",
+      "createdAt": "2026-12-12T22:54:30.705Z",
+      "rep": "Karina Vasquez",
+      "email": "vcohenarazi@gmail.com",
+      "phone": "+18183319156"
+    },
+    {
+      "name": "Arturo Lopez",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-12T22:13:33.013Z",
+      "rep": "Estefania Colin",
+      "email": "mrkooldad1954@gmail.com",
+      "phone": "+16263781979"
     }
   ]
 }
