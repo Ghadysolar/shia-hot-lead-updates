@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T09:18:30.637548Z",
+  "totalHotLeads": 2,
+  "totals": {
+    "hot": 2,
+    "contacted": 0,
+    "booked": 0
+  },
+  "stageBreakdown": [
+    {
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "count": 2
+    }
+  ],
+  "leads": [
+    {
+      "name": "Maria Diaz",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-13T21:48:17.581Z",
+      "rep": "Tania Díaz",
+      "email": "lasamericasts47@yahoo.com",
+      "phone": "+13237704376"
+    },
+    {
+      "name": "Luis Perez",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-13T21:30:21.651Z",
+      "rep": "Tania Díaz",
+      "email": "luisperez.nhis@gmail.com",
+      "phone": "+15626669787"
+    }
+  ]
+}
