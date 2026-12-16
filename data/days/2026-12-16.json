@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T09:24:04.178307Z",
+  "totalHotLeads": 4,
+  "totals": {
+    "hot": 2,
+    "contacted": 2,
+    "booked": 0
+  },
+  "stageBreakdown": [
+    {
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "count": 2
+    },
+    {
+      "stage": "Sin respuesta y contactado Karina",
+      "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "count": 1
+    }
+  ],
+  "leads": [
+    {
+      "name": "Julio Amaya",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-16T05:54:37.543Z",
+      "rep": "Esmeralda Ribon",
+      "email": "julioamaya77@gmail.com",
+      "phone": "+13238643129"
+    },
+    {
+      "name": "jayfrontdor yang",
+      "stage": "Sin respuesta y contactado Karina",
+      "bucket": "contacted",
+      "createdAt": "2026-12-16T02:35:08.784Z",
+      "rep": "Karina Vasquez",
+      "email": "jayarthurtonyyang@gmail.com",
+      "phone": "+16267261131"
+    },
+    {
+      "name": "Jose Lopez",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-15T21:53:49.396Z",
+      "rep": "Estefania Colin",
+      "email": "jtony123@yahoo.com.mx",
+      "phone": "+19098386459"
+    },
+    {
+      "name": "Ricardo Passalacqua",
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "createdAt": "2026-12-15T21:00:50.433Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "rikipassalacqua@hotmail.com",
+      "phone": "+19092479191"
+    }
+  ]
+}

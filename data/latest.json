@@ -1,110 +1,65 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T15:13:03.678281Z",
-  "totalHotLeads": 9,
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T09:24:04.178307Z",
+  "totalHotLeads": 4,
   "totals": {
-    "hot": 5,
+    "hot": 2,
     "contacted": 2,
-    "booked": 2
+    "booked": 0
   },
   "stageBreakdown": [
     {
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "count": 5
+      "count": 2
+    },
+    {
+      "stage": "Sin respuesta y contactado Karina",
+      "bucket": "contacted",
+      "count": 1
     },
     {
       "stage": "Sin Respuesta (Seguimiento)",
       "bucket": "contacted",
-      "count": 2
-    },
-    {
-      "stage": "Cita Agendada",
-      "bucket": "booked",
-      "count": 2
+      "count": 1
     }
   ],
   "leads": [
     {
-      "name": "Celia Castro",
+      "name": "Julio Amaya",
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "createdAt": "2026-12-15T13:33:50.519Z",
-      "rep": "Tania Díaz",
-      "email": "maria.escarrega@me.com",
-      "phone": "+17604047737"
-    },
-    {
-      "name": "Gyssell Mendoza",
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "createdAt": "2026-12-15T09:32:02.803Z",
-      "rep": "Daglys  Rugeles",
-      "email": "gyssellm@icloud.com",
-      "phone": "+16198851007"
-    },
-    {
-      "name": "Fernando o Janet Conn",
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "createdAt": "2026-12-15T05:35:32.257Z",
+      "createdAt": "2026-12-16T05:54:37.543Z",
       "rep": "Esmeralda Ribon",
-      "email": "janetconn1018@gmail.com",
-      "phone": "+19093299339"
+      "email": "julioamaya77@gmail.com",
+      "phone": "+13238643129"
     },
     {
-      "name": "Francisco Martinez Martinez",
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "createdAt": "2026-12-15T04:40:58.544Z",
+      "name": "jayfrontdor yang",
+      "stage": "Sin respuesta y contactado Karina",
+      "bucket": "contacted",
+      "createdAt": "2026-12-16T02:35:08.784Z",
       "rep": "Karina Vasquez",
-      "email": "fcoymonica1@gmail.com",
-      "phone": "+18186023393"
+      "email": "jayarthurtonyyang@gmail.com",
+      "phone": "+16267261131"
     },
     {
-      "name": "Waldemar Carcano",
+      "name": "Jose Lopez",
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "createdAt": "2026-12-15T03:52:50.890Z",
+      "createdAt": "2026-12-15T21:53:49.396Z",
       "rep": "Estefania Colin",
-      "email": "waldemarcarcano@gmail.com",
-      "phone": "+16269563791"
+      "email": "jtony123@yahoo.com.mx",
+      "phone": "+19098386459"
     },
     {
-      "name": "Dayana Bravo",
+      "name": "Ricardo Passalacqua",
       "stage": "Sin Respuesta (Seguimiento)",
       "bucket": "contacted",
-      "createdAt": "2026-12-15T02:57:50.771Z",
+      "createdAt": "2026-12-15T21:00:50.433Z",
       "rep": "Itzel Gálvez Martínez",
-      "email": "bravoscarwash@yahoo.com",
-      "phone": "+14087266329"
-    },
-    {
-      "name": "Samuel Aguilar",
-      "stage": "Cita Agendada",
-      "bucket": "booked",
-      "createdAt": "2026-12-15T01:10:17.923Z",
-      "rep": "Tania Díaz",
-      "email": "samagui07@hotmail.com",
-      "phone": "+15624459634"
-    },
-    {
-      "name": "Eladio Campos",
-      "stage": "Cita Agendada",
-      "bucket": "booked",
-      "createdAt": "2026-12-14T23:49:15.886Z",
-      "rep": "Daglys  Rugeles",
-      "email": "eladiocampos7071@gmail.com",
-      "phone": "+15103758015"
-    },
-    {
-      "name": "Adrian Jose",
-      "stage": "Sin Respuesta (Seguimiento)",
-      "bucket": "contacted",
-      "createdAt": "2026-12-14T22:51:52.197Z",
-      "rep": "Esmeralda Ribon",
-      "email": "freedom900622@gmail.com",
-      "phone": "+13233525110"
+      "email": "rikipassalacqua@hotmail.com",
+      "phone": "+19092479191"
     }
   ]
 }
