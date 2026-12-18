@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T00:07:12.293254Z",
+  "totalHotLeads": 1,
+  "totals": {
+    "hot": 1,
+    "contacted": 0,
+    "booked": 0
+  },
+  "stageBreakdown": [
+    {
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "count": 1
+    }
+  ],
+  "leads": [
+    {
+      "name": "Maxy Vigil",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-17T21:11:16.445Z",
+      "rep": "Estefania Colin",
+      "email": "maxxwerr@gmail.com",
+      "phone": "+17148657725"
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T01:40:47.996528Z",
-  "totalHotLeads": 2,
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T00:07:12.293254Z",
+  "totalHotLeads": 1,
   "totals": {
-    "hot": 2,
+    "hot": 1,
     "contacted": 0,
     "booked": 0
   },
@@ -11,27 +11,18 @@
     {
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "count": 2
+      "count": 1
     }
   ],
   "leads": [
     {
-      "name": "Ele Amy Esteban",
+      "name": "Maxy Vigil",
       "stage": "Hot Lead In",
       "bucket": "hot",
-      "createdAt": "2026-12-16T23:54:29.113Z",
-      "rep": "Karina Vasquez",
-      "email": "centralcul2014@gmail.com",
-      "phone": "+12099926555"
-    },
-    {
-      "name": "Ana Giraldez",
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "createdAt": "2026-12-16T21:43:13.156Z",
+      "createdAt": "2026-12-17T21:11:16.445Z",
       "rep": "Estefania Colin",
-      "email": "loansbyanamaria@gmail.com",
-      "phone": "+16195183100"
+      "email": "maxxwerr@gmail.com",
+      "phone": "+17148657725"
     }
   ]
 }
