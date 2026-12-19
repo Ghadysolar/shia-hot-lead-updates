@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T23:41:27.579295Z",
+  "totalHotLeads": 1,
+  "totals": {
+    "hot": 1,
+    "contacted": 0,
+    "booked": 0
+  },
+  "stageBreakdown": [
+    {
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "count": 1
+    }
+  ],
+  "leads": [
+    {
+      "name": "Leopoldo Bernucci",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-19T23:19:22.934Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "lmbernucci@ucdavis.edu",
+      "phone": "+15302199687"
+    }
+  ]
+}
