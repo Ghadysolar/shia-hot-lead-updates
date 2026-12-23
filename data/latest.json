@@ -1,56 +1,28 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T02:31:00.181816Z",
-  "totalHotLeads": 3,
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T00:57:20.885045Z",
+  "totalHotLeads": 1,
   "totals": {
-    "hot": 1,
-    "contacted": 0,
-    "booked": 2
+    "hot": 0,
+    "contacted": 1,
+    "booked": 0
   },
   "stageBreakdown": [
     {
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "count": 1
-    },
-    {
-      "stage": "Descalificado",
-      "bucket": "booked",
-      "count": 1
-    },
-    {
-      "stage": "No se presento y sentado Karina",
-      "bucket": "booked",
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
       "count": 1
     }
   ],
   "leads": [
     {
-      "name": "Ernesto Farias",
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "createdAt": "2026-12-22T02:19:16.971Z",
-      "rep": "Daglys  Rugeles",
-      "email": "ernestofarias121@gmail.com",
-      "phone": "+13235741455"
-    },
-    {
-      "name": "David Guillen",
-      "stage": "Descalificado",
-      "bucket": "booked",
-      "createdAt": "2026-12-22T01:49:43.336Z",
+      "name": "Rodrigo Mafla",
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "createdAt": "2026-12-23T00:36:30.085Z",
       "rep": "Esmeralda Ribon",
-      "email": "david.carpetstudio@att.net",
-      "phone": "+13109251200"
-    },
-    {
-      "name": "Rigoberto Victoria",
-      "stage": "No se presento y sentado Karina",
-      "bucket": "booked",
-      "createdAt": "2026-12-21T22:10:23.682Z",
-      "rep": "Karina Vasquez",
-      "email": "rigobertovictoria17@gmail.com",
-      "phone": "+15623613872"
+      "email": "rodmster@gmail.com",
+      "phone": "+19099732908"
     }
   ]
 }
