@@ -1,28 +1,12 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T00:57:20.885045Z",
-  "totalHotLeads": 1,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T01:04:31.249984Z",
+  "totalHotLeads": 0,
   "totals": {
     "hot": 0,
-    "contacted": 1,
+    "contacted": 0,
     "booked": 0
   },
-  "stageBreakdown": [
-    {
-      "stage": "Sin Respuesta (Seguimiento)",
-      "bucket": "contacted",
-      "count": 1
-    }
-  ],
-  "leads": [
-    {
-      "name": "Rodrigo Mafla",
-      "stage": "Sin Respuesta (Seguimiento)",
-      "bucket": "contacted",
-      "createdAt": "2026-12-23T00:36:30.085Z",
-      "rep": "Esmeralda Ribon",
-      "email": "rodmster@gmail.com",
-      "phone": "+19099732908"
-    }
-  ]
+  "stageBreakdown": [],
+  "leads": []
 }
