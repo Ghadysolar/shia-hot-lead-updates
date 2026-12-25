@@ -1,12 +1,55 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T01:04:31.249984Z",
-  "totalHotLeads": 0,
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T01:01:13.649293Z",
+  "totalHotLeads": 4,
   "totals": {
-    "hot": 0,
+    "hot": 4,
     "contacted": 0,
     "booked": 0
   },
-  "stageBreakdown": [],
-  "leads": []
+  "stageBreakdown": [
+    {
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "count": 4
+    }
+  ],
+  "leads": [
+    {
+      "name": "CARLOS Dominguez",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-24T22:06:11.920Z",
+      "rep": "Daglys  Rugeles",
+      "email": "doncarlos1227@gmail.com",
+      "phone": "+18185315628"
+    },
+    {
+      "name": "Edgard Quiroz",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-24T21:49:01.842Z",
+      "rep": "Esmeralda Ribon",
+      "email": "qteam@live.com",
+      "phone": "+19493945030"
+    },
+    {
+      "name": "Juan Veizaga",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-24T21:23:00.809Z",
+      "rep": "Karina Vasquez",
+      "email": "jjveizaga@yahoo.com",
+      "phone": "+16265367517"
+    },
+    {
+      "name": "Leandro Perez",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-24T21:03:11.759Z",
+      "rep": "Estefania Colin",
+      "email": "leandroperez@gmail.com",
+      "phone": "+14155329268"
+    }
+  ]
 }
