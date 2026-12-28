@@ -1,56 +1,12 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T00:18:31.565439Z",
-  "totalHotLeads": 3,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T00:30:20.831752Z",
+  "totalHotLeads": 0,
   "totals": {
-    "hot": 1,
-    "contacted": 1,
-    "booked": 1
+    "hot": 0,
+    "contacted": 0,
+    "booked": 0
   },
-  "stageBreakdown": [
-    {
-      "stage": "Sin Respuesta (Seguimiento)",
-      "bucket": "contacted",
-      "count": 1
-    },
-    {
-      "stage": "Descalificado",
-      "bucket": "booked",
-      "count": 1
-    },
-    {
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "count": 1
-    }
-  ],
-  "leads": [
-    {
-      "name": "Frank Solar",
-      "stage": "Sin Respuesta (Seguimiento)",
-      "bucket": "contacted",
-      "createdAt": "2026-12-26T23:59:32.450Z",
-      "rep": "Esmeralda Ribon",
-      "email": "solarf24@gmail.com",
-      "phone": "+15103967855"
-    },
-    {
-      "name": "Carlos Macias",
-      "stage": "Descalificado",
-      "bucket": "booked",
-      "createdAt": "2026-12-26T21:43:51.506Z",
-      "rep": "Karina Vasquez",
-      "email": "maciascarlos972@gmail.com",
-      "phone": "+18312618680"
-    },
-    {
-      "name": "Edson Gonz",
-      "stage": "Hot Lead In",
-      "bucket": "hot",
-      "createdAt": "2026-12-26T21:08:53.664Z",
-      "rep": "Estefania Colin",
-      "email": "edsongonzalezz12@gmail.com",
-      "phone": "+13104803481"
-    }
-  ]
+  "stageBreakdown": [],
+  "leads": []
 }
