@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T03:25:16.463094Z",
+  "totalHotLeads": 2,
+  "totals": {
+    "hot": 0,
+    "contacted": 1,
+    "booked": 1
+  },
+  "stageBreakdown": [
+    {
+      "stage": "Sin respuests y contactado Daglys",
+      "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "Cita Agendada",
+      "bucket": "booked",
+      "count": 1
+    }
+  ],
+  "leads": [
+    {
+      "name": "Jesus Deniz",
+      "stage": "Sin respuests y contactado Daglys",
+      "bucket": "contacted",
+      "createdAt": "2026-12-29T02:01:07.554Z",
+      "rep": "Daglys  Rugeles",
+      "email": "jesusdeniz1990@gmail.com",
+      "phone": "+13234488498"
+    },
+    {
+      "name": "Gerardo Rodriguez",
+      "stage": "Cita Agendada",
+      "bucket": "booked",
+      "createdAt": "2026-12-29T01:43:17.490Z",
+      "rep": "Esmeralda Ribon",
+      "email": "gerardorodr1772@gmail.com",
+      "phone": "+13502264599"
+    }
+  ]
+}
