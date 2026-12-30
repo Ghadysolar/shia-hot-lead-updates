@@ -1,42 +1,37 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T03:25:16.463094Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T01:44:59.565180Z",
   "totalHotLeads": 2,
   "totals": {
-    "hot": 0,
-    "contacted": 1,
-    "booked": 1
+    "hot": 2,
+    "contacted": 0,
+    "booked": 0
   },
   "stageBreakdown": [
     {
-      "stage": "Sin respuests y contactado Daglys",
-      "bucket": "contacted",
-      "count": 1
-    },
-    {
-      "stage": "Cita Agendada",
-      "bucket": "booked",
-      "count": 1
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "count": 2
     }
   ],
   "leads": [
     {
-      "name": "Jesus Deniz",
-      "stage": "Sin respuests y contactado Daglys",
-      "bucket": "contacted",
-      "createdAt": "2026-12-29T02:01:07.554Z",
-      "rep": "Daglys  Rugeles",
-      "email": "jesusdeniz1990@gmail.com",
-      "phone": "+13234488498"
+      "name": "Jesus Zapata",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-30T01:39:26.367Z",
+      "rep": "Estefania Colin",
+      "email": "j-zapata@att.net",
+      "phone": "+18313202180"
     },
     {
-      "name": "Gerardo Rodriguez",
-      "stage": "Cita Agendada",
-      "bucket": "booked",
-      "createdAt": "2026-12-29T01:43:17.490Z",
-      "rep": "Esmeralda Ribon",
-      "email": "gerardorodr1772@gmail.com",
-      "phone": "+13502264599"
+      "name": "Maria Arana",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-30T01:28:16.267Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "maarana56@yahoo.com",
+      "phone": "+19166890294"
     }
   ]
 }

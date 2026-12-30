@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T01:44:59.565180Z",
+  "totalHotLeads": 2,
+  "totals": {
+    "hot": 2,
+    "contacted": 0,
+    "booked": 0
+  },
+  "stageBreakdown": [
+    {
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "count": 2
+    }
+  ],
+  "leads": [
+    {
+      "name": "Jesus Zapata",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-30T01:39:26.367Z",
+      "rep": "Estefania Colin",
+      "email": "j-zapata@att.net",
+      "phone": "+18313202180"
+    },
+    {
+      "name": "Maria Arana",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-30T01:28:16.267Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "maarana56@yahoo.com",
+      "phone": "+19166890294"
+    }
+  ]
+}
