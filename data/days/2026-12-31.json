@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T01:28:18.165692Z",
+  "totalHotLeads": 7,
+  "totals": {
+    "hot": 2,
+    "contacted": 4,
+    "booked": 1
+  },
+  "stageBreakdown": [
+    {
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "count": 2
+    },
+    {
+      "stage": "Sin respuesta y contactado Karina",
+      "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "Cita Agendada",
+      "bucket": "booked",
+      "count": 1
+    },
+    {
+      "stage": "Sin respuests y contactado Daglys",
+      "bucket": "contacted",
+      "count": 1
+    },
+    {
+      "stage": "CALL LATER",
+      "bucket": "contacted",
+      "count": 1
+    }
+  ],
+  "leads": [
+    {
+      "name": "Miguel Chong",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-31T01:07:44.812Z",
+      "rep": "Esmeralda Ribon",
+      "email": "chongcheeyuenpuy@gmail.com",
+      "phone": "+16263917244"
+    },
+    {
+      "name": "Alejandro Munoz Munoz",
+      "stage": "Sin respuesta y contactado Karina",
+      "bucket": "contacted",
+      "createdAt": "2026-12-30T23:52:34.974Z",
+      "rep": "Karina Vasquez",
+      "email": "alex128456@gmail.com",
+      "phone": "+15595155274"
+    },
+    {
+      "name": "Jose Salinas",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-30T23:14:08.843Z",
+      "rep": "Estefania Colin",
+      "email": "margarita010298@yahoo.com",
+      "phone": "+17143103988"
+    },
+    {
+      "name": "Fernando Martinez",
+      "stage": "Sin Respuesta (Seguimiento)",
+      "bucket": "contacted",
+      "createdAt": "2026-12-30T22:50:37.376Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "fernym3755@gmail.com",
+      "phone": "+14424388719"
+    },
+    {
+      "name": "Pedro Mejia Portillo",
+      "stage": "Cita Agendada",
+      "bucket": "booked",
+      "createdAt": "2026-12-30T22:47:44.524Z",
+      "rep": "Tania Díaz",
+      "email": "perico7920@gmail.com",
+      "phone": "+15102948432"
+    },
+    {
+      "name": "Heidy Valenzuela",
+      "stage": "Sin respuests y contactado Daglys",
+      "bucket": "contacted",
+      "createdAt": "2026-12-30T21:37:58.348Z",
+      "rep": "Daglys  Rugeles",
+      "email": "negrita-cucurimbe@hotmail.com",
+      "phone": "+19092520934"
+    },
+    {
+      "name": "Pastor Sotelo",
+      "stage": "CALL LATER",
+      "bucket": "contacted",
+      "createdAt": "2026-12-30T21:15:02.799Z",
+      "rep": "Tania Díaz",
+      "email": null,
+      "phone": "+19518059401"
+    }
+  ]
+}
