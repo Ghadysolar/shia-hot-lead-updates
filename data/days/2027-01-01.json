@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T01:46:22.368612Z",
+  "totalHotLeads": 1,
+  "totals": {
+    "hot": 1,
+    "contacted": 0,
+    "booked": 0
+  },
+  "stageBreakdown": [
+    {
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "count": 1
+    }
+  ],
+  "leads": [
+    {
+      "name": "Angie Baloni",
+      "stage": "Hot Lead In",
+      "bucket": "hot",
+      "createdAt": "2026-12-31T22:10:50.820Z",
+      "rep": "Itzel Gálvez Martínez",
+      "email": "ifelego@hotmail.com",
+      "phone": "+16194325896"
+    }
+  ]
+}
