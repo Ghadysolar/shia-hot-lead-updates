@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T01:47:50.784666Z",
+  "totalHotLeads": 0,
+  "totals": {
+    "hot": 0,
+    "contacted": 0,
+    "booked": 0
+  },
+  "stageBreakdown": [],
+  "leads": []
+}
